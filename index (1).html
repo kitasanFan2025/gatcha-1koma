@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Drawing a 1-koma...</title>
+<noscript><meta http-equiv="refresh" content="0;url=https://umamusu.wiki/Category:1-koma_Comics"></noscript>
+<style>
+html,body{height:100%;margin:0}
+body{display:grid;place-items:center;background:#141114;color:#f4f1ec;font:700 18px/1.4 system-ui,sans-serif;text-align:center;padding:16px}
+a{color:#ff4d55}
+</style>
+<script>
+// Each tap opens the image of one of the game's 1-koma comics, served by the Umamusume Wiki.
+// Nothing is copied here: this page only picks a link and goes to it.
+(function () {
+  var FILES = ["Admire_Groove_1koma_01.png","Admire_Vega_1koma_01_(EN).png","Admire_Vega_1koma_02_(EN).png","Agnes_Digital_1koma_01_(EN).jpeg","Agnes_Tachyon_1koma_01_(EN).jpeg","Agnes_Tachyon_1koma_02.png","Air_Groove_1koma_01_(EN).jpeg","Air_Messiah_1koma_01.png","Air_Shakur_1koma_01_(EN).jpeg","Air_Shakur_1koma_02.png","Akikawa_Yayoi_1koma_01_(EN).png","Almond_Eye_1koma_01.png","Almond_Eye_1koma_02.png","Anshinzawa_Sasami_1koma_01_(EN).png","Aston_Machan_1koma_01_(EN).png","Bamboo_Memory_1koma_01_(EN).png","Bamboo_Memory_1koma_02.png","Believe_1koma_01.png","Biko_Pegasus_1koma_01_(EN).jpeg","Bitter_Glasse_1koma_01_(EN).png","Biwa_Hayahide_1koma_01_(EN).jpeg","Blast_Onepiece_1koma_01.png","Bubble_Gum_Fellow_1koma_01.png","Buena_Vista_1koma_01.png","Byerley_Turk_1koma_01.png","Calstone_Light_O_1koma_01.png","Casino_Drive_1koma_01.png","Cesario_1koma_01.png","Cesario_1koma_02.png","Cheval_Grand_1koma_01.png","Chrono_Genesis_1koma_01.png","Copano_Rickey_1koma_01_(EN).png","Curren_Bouquetd'or_1koma_01.png","Curren_Chan_1koma_01_(EN).jpeg","Daiichi_Ruby_1koma_01.png","Daitaku_Helios_1koma_01_(EN).png","Daiwa_Scarlet_1koma_01_(EN).jpg","Dantsu_Flame_1koma_01.png","Daring_Heart_1koma_01.png","Daring_Tact_1koma_01.png","Daring_Tact_1koma_02.png","Darley_Arabian_1koma_01.png","Dream_Journey_1koma_01.png","Duramente_1koma_01.png","Duramente_1koma_02.png","Durandal_1koma_01.png","Efforia_1koma_01.png","Eishin_Flash_1koma_01_(EN).jpeg","Eishin_Flash_1koma_02.png","El_Condor_Pasa_1koma_01_(EN).png","El_Condor_Pasa_1koma_02.png","Epiphaneia_1koma_01.png","Epiphaneia_1koma_02.png","Espoir_City_1koma_01.png","Fenomeno_1koma_01.png","Fine_Motion_1koma_01_(EN).png","Fine_Motion_1koma_02.png","Forever_Young_1koma_01.png","Fuji_Kiseki_1koma_01_(EN).jpeg","Furioso_1koma_01.png","Fusaichi_Pandora_1koma_01.png","Fusaichi_Pandora_1koma_02.png","Gentildonna_1koma_01.png","Godolphin_Barb_1koma_01.png","Gold_City_1koma_01_(EN).jpeg","Gold_City_1koma_02.png","Gold_Ship_1koma_01_(EN).jpeg","Gold_Ship_1koma_02.png","Gran_Alegria_1koma_01.png","Grass_Wonder_1koma_01_(EN).jpeg","Haiseiko_1koma_01.png","Happy_Meek_1koma_01_(EN).png","Haru_Urara_1koma_01_(EN).jpeg","Hayakawa_Tazuna_1koma_01_(EN).png","Hayakawa_Tazuna_1koma_02.png","Hishi_Akebono_1koma_01_(EN).png","Hishi_Amazon_1koma_01_(EN).jpeg","Hishi_Miracle_1koma_01.png","Hokko_Tarumae_1koma_01_(EN).png","Hoshina_Kiyoko_1koma_01.png","Ikuno_Dictus_1koma_01_(EN).png","Inari_One_1koma_01_(EN).png","Inari_One_1koma_02.png","Ines_Fujin_1koma_01_(EN).jpeg","Jungle_Pocket_1koma_01.png","Jungle_Pocket_1koma_02.png","K.S.Miracle_1koma_01.png","Kashimoto_Riko_1koma_01_(EN).png","Katsuragi_Ace_1koma_01.png","Kawakami_Princess_1koma_01_(EN).png","Kawakami_Princess_1koma_02.png","King_Halo_1koma_01_(EN).jpeg","King_Halo_1koma_02.png","Kiryuin_Aoi_1koma_01_(EN).png","Kiseki_1koma_01.png","Kitasan_Black_1koma_01_(EN).png","Kitasan_Black_1koma_02_(EN).png","Light_Hello_1koma_01.png","Light_Hello_1koma_02.png","Little_Cocon_1koma_01_(EN).png","Logotype_1koma_01.png","Loves_Only_You_1koma_01.png","Loves_Only_You_1koma_02.png","Lucky_Lilac_1koma_01.png","Manhattan_Cafe_1koma_01_(EN).jpeg","Manhattan_Cafe_1koma_02.png","Marche_Lorraine_1koma_01.png","Maruzensky_1koma_01_(EN).jpg","Marvelous_Sunday_1koma_01_(EN).jpeg","Marvelous_Sunday_1koma_02.png","Matikanefukukitaru_1koma_01_(EN).jpg","Matikanetannhauser_1koma_01_(EN).png","Matikanetannhauser_1koma_02_(EN).png","Mayano_Top_Gun_1koma_01_(EN).jpeg","Mayano_Top_Gun_1koma_02_(EN).png","Meisho_Doto_1koma_01_(EN).jpeg","Meisho_Doto_1koma_02.png","Mejiro_Ardan_1koma_01_(EN).png","Mejiro_Ardan_1koma_02_(EN).png","Mejiro_Bright_1koma_01_(EN).png","Mejiro_Dober_1koma_01_(EN).jpeg","Mejiro_Dober_1koma_02.png","Mejiro_McQueen_1koma_01_(EN).jpeg","Mejiro_McQueen_1koma_02_(EN).png","Mejiro_Palmer_1koma_01_(EN).png","Mejiro_Ramonu_1koma_01.png","Mejiro_Ryan_1koma_01_(EN).jpeg","Mejiro_Ryan_1koma_02.png","Mihono_Bourbon_1koma_01_(EN).jpeg","Mihono_Bourbon_1koma_02.png","Mr._C.B._1koma_01_(EN).png","Mr._C.B._1koma_02.png","Nakayama_Festa_1koma_01_(EN).png","Nakayama_Festa_1koma_02.png","Narita_Brian_1koma_01_(EN).png","Narita_Brian_1koma_02.png","Narita_Taishin_1koma_01_(EN).jpeg","Narita_Top_Road_1koma_01_(EN).png","No_Reason_1koma_01.png","North_Flight_1koma_01.png","Oguri_Cap_1koma_01_(EN).jpeg","Oguri_Cap_1koma_02.png","Rice_Shower_1koma_01_(EN).jpeg","Rice_Shower_1koma_02.png","Satono_Diamond_1koma_02_(EN).png","Seeking_the_Pearl_1koma_01_(EN).png","Silence_Suzuka_1koma_02_(EN).png","Special_Week_1koma_02_(EN).png","Sweep_Tosho_1koma_01_(EN).png","Titleholder_1koma_01.png","Tokai_Teio_1koma_02_(EN).png","Winning_Ticket_1koma_01_(EN).jpeg","Seiun_Sky_1koma_02.png","Sirius_Symboli_1koma_01_(EN).png","Otonashi_Etsuko_1koma_01_(EN).png","Yamanin_Zephyr_1koma_01_(EN).png"];
+  var BASE = 'https://umamusu.wiki/Special:FilePath/'; // MediaWiki's direct-to-image address
+  var last = null;
+  try { last = localStorage.getItem('koma-last'); } catch (e) {}
+  var f;
+  do { f = FILES[Math.floor(Math.random() * FILES.length)]; } while (FILES.length > 1 && f === last);
+  try { localStorage.setItem('koma-last', f); } catch (e) {}
+  var url = BASE + encodeURI(f);
+  window.__komaUrl = url;
+  location.replace(url);
+})();
+</script>
+</head>
+<body>
+<p>Drawing your 1-koma&hellip;<br><a id="go" href="https://umamusu.wiki/Category:1-koma_Comics">Tap here if nothing happens</a></p>
+<script>if (window.__komaUrl) document.getElementById('go').href = window.__komaUrl;</script>
+</body>
+</html>
