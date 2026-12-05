@@ -17,7 +17,7 @@ a{color:#ff4d55}
   var BASE = 'https://umamusu.wiki/Special:FilePath/'; // MediaWiki's direct-to-image address
   var last = null;
   try { last = localStorage.getItem('koma-last'); } catch (e) {}
-  var EN_WEIGHT = 3;
+  var EN_WEIGHT = 4;
   var w = function (x) { return x.indexOf('(EN)') > -1 ? EN_WEIGHT : 1; };
   var total = 0, i;
   for (i = 0; i < FILES.length; i++) if (FILES[i] !== last) total += w(FILES[i]);
